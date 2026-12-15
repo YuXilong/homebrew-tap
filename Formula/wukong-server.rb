@@ -2,9 +2,9 @@
 class WukongServer < Formula
   desc "WuKong MQTT 消息处理服务"
   homepage "https://github.com/YuXilong/cocoapods-publish"
-  url "https://github.com/YuXilong/cocoapods-publish/releases/download/v2.2.0/wukong-server_arm64_1.0.23"
-  version "1.0.23"
-  sha256 "f7baffd62641960b9f190822b69236c66b6b81cc670e55b9a2bbeec57d904418"
+  url "https://github.com/YuXilong/cocoapods-publish/releases/download/v2.2.0/wukong-server_arm64_1.0.24"
+  version "1.0.24"
+  sha256 "23dd8dc600159600cd3f9b66966dfb614aec447e92ca52e625c89380ba8097a5"
   license :cannot_represent
 
   depends_on arch: :arm64
